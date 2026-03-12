@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Daily Job Digest</title>
+</head>
+<body style="margin:0;padding:0;background:#f4f6f8;font-family:Arial,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" style="background:#f4f6f8;padding:40px 0;">
+    <tr><td align="center">
+      <table width="600" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+
+        <!-- Header -->
+        <tr>
+          <td style="background:linear-gradient(135deg,#2563eb,#1d4ed8);padding:28px;text-align:center;">
+            <h1 style="color:#ffffff;margin:0;font-size:24px;">🔍 Daily Job Digest</h1>
+            <p style="color:#bfdbfe;margin:6px 0 0;font-size:13px;">Fresh listings matched to your profile</p>
+          </td>
+        </tr>
+
+        <!-- Intro -->
+        <tr>
+          <td style="padding:32px 32px 16px;">
+            <p style="color:#1e293b;font-size:16px;margin:0 0 8px;">
+              Hi {{ user_name }},
+            </p>
+            <p style="color:#475569;font-size:14px;line-height:1.6;margin:0;">
+              Here are your top {{ jobs|length }} job matches posted in the last 24 hours,
+              ranked by fit with your optimized resume.
+            </p>
+          </td>
+        </tr>
+
+        <!-- Job Listings -->
+        {% for job in jobs %}
+        <tr>
+          <td style="padding:8px 32px;">
+            <table width="100%" cellpadding="0" cellspacing="0" style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;overflow:hidden;">
+              <tr>
+                <td style="padding:16px;">
+                  <!-- Score Badge -->
+                  <table width="100%" cellpadding="0" cellspacing="0">
+                    <tr>
+                      <td>
+                        <div style="color:#1e293b;font-weight:600;font-size:15px;margin-bottom:4px;">
+                          {{ job.title }}
+                        </div>
+                        <div style="color:#64748b;font-size:13px;">
+                          {{ job.company }} · {{ job.location }}
+                        </div>
+                      </td>
+                      <td align="right" valign="top">
+                        {% if job.match_score >= 80 %}
+                        <div style="background:#dcfce7;color:#15803d;border-radius:20px;padding:4px 12px;font-size:12px;font-weight:600;white-space:nowrap;">
+                          {{ job.match_score|int }}% match
+                        </div>
+                        {% elif job.match_score >= 60 %}
+                        <div style="background:#fef9c3;color:#a16207;border-radius:20px;padding:4px 12px;font-size:12px;font-weight:600;white-space:nowrap;">
+                          {{ job.match_score|int }}% match
+                        </div>
+                        {% else %}
+                        <div style="background:#fee2e2;color:#b91c1c;border-radius:20px;padding:4px 12px;font-size:12px;font-weight:600;white-space:nowrap;">
+                          {{ job.match_score|int }}% match
+                        </div>
+                        {% endif %}
+                      </td>
+                    </tr>
+                  </table>
+                  {% if job.match_reason %}
+                  <p style="color:#475569;font-size:13px;margin:8px 0 12px;line-height:1.4;">
+                    {{ job.match_reason }}
+                  </p>
+                  {% endif %}
+                  <a href="{{ job.apply_url }}" style="background:#2563eb;color:#ffffff;text-decoration:none;padding:8px 16px;border-radius:6px;font-size:13px;font-weight:600;display:inline-block;">
+                    Apply Now →
+                  </a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        {% endfor %}
+
+        <!-- Footer -->
+        <tr>
+          <td style="background:#f8fafc;border-top:1px solid #e2e8f0;padding:24px;text-align:center;margin-top:16px;">
+            <p style="color:#94a3b8;font-size:12px;margin:0;">
+              © 2026 Upwell · <a href="#" style="color:#2563eb;">Manage Preferences</a> ·
+              <a href="#" style="color:#2563eb;">Unsubscribe</a>
+            </p>
+          </td>
+        </tr>
+
+      </table>
+    </td></tr>
+  </table>
+</body>
+</html>

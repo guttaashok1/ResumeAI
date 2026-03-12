@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+uploads/
+*.pdf
+*.docx
+htmlcov/
+.coverage
+.pytest_cache/
+dist/
+*.egg-info/

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    @page { size: letter; margin: 0.75in; }
+    body { font-family: Arial, sans-serif; font-size: 11pt; color: #1a1a1a; line-height: 1.4; }
+    h1 { font-size: 20pt; color: #1e293b; margin: 0 0 4px; text-align: center; }
+    .contact { text-align: center; color: #475569; font-size: 10pt; margin-bottom: 16px; }
+    hr { border: none; border-top: 2px solid #2563eb; margin: 12px 0; }
+    h2 { font-size: 12pt; color: #2563eb; text-transform: uppercase; letter-spacing: 0.05em;
+         margin: 16px 0 6px; border-bottom: 1px solid #e2e8f0; padding-bottom: 4px; }
+    p { margin: 4px 0; }
+    ul { margin: 4px 0 8px 0; padding-left: 20px; }
+    li { margin-bottom: 3px; }
+    pre { white-space: pre-wrap; font-family: Arial, sans-serif; font-size: 11pt; margin: 0; }
+  </style>
+</head>
+<body>
+  <h1>{{ user_name }}</h1>
+  <div class="contact">Optimized for: {{ target_role }}</div>
+  <hr>
+  <pre>{{ optimized_text }}</pre>
+</body>
+</html>

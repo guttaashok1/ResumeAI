@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Optimized Resume is Ready</title>
+</head>
+<body style="margin:0;padding:0;background:#f4f6f8;font-family:Arial,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" style="background:#f4f6f8;padding:40px 0;">
+    <tr><td align="center">
+      <table width="600" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+
+        <!-- Header -->
+        <tr>
+          <td style="background:linear-gradient(135deg,#2563eb,#1d4ed8);padding:32px;text-align:center;">
+            <h1 style="color:#ffffff;margin:0;font-size:28px;font-weight:700;">Upwell</h1>
+            <p style="color:#bfdbfe;margin:8px 0 0;font-size:14px;">AI-Powered Resume Optimization</p>
+          </td>
+        </tr>
+
+        <!-- Body -->
+        <tr>
+          <td style="padding:40px;">
+            <h2 style="color:#1e293b;margin:0 0 16px;font-size:22px;">
+              Your optimized resume is ready, {{ user_name }}!
+            </h2>
+            <p style="color:#475569;line-height:1.6;margin:0 0 24px;">
+              Great news! Your resume has been professionally optimized for <strong>{{ target_role }}</strong>.
+              All files are attached to this email for your convenience.
+            </p>
+
+            <!-- ATS Score Box -->
+            <table width="100%" cellpadding="0" cellspacing="0" style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:8px;margin-bottom:32px;">
+              <tr>
+                <td style="padding:24px;text-align:center;">
+                  <p style="color:#0369a1;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:0.05em;margin:0 0 16px;">
+                    ATS Keyword Match Score
+                  </p>
+                  <table width="100%" cellpadding="0" cellspacing="0">
+                    <tr>
+                      <td align="center" width="40%">
+                        <div style="color:#94a3b8;font-size:12px;margin-bottom:4px;">BEFORE</div>
+                        <div style="color:#dc2626;font-size:36px;font-weight:700;">{{ ats_score_before }}%</div>
+                      </td>
+                      <td align="center" width="20%">
+                        <div style="color:#2563eb;font-size:24px;">→</div>
+                      </td>
+                      <td align="center" width="40%">
+                        <div style="color:#94a3b8;font-size:12px;margin-bottom:4px;">AFTER</div>
+                        <div style="color:#16a34a;font-size:36px;font-weight:700;">{{ ats_score_after }}%</div>
+                      </td>
+                    </tr>
+                  </table>
+                  <div style="background:#dcfce7;border-radius:20px;display:inline-block;padding:6px 16px;margin-top:12px;">
+                    <span style="color:#15803d;font-weight:600;font-size:14px;">
+                      +{{ score_improvement }}% improvement
+                    </span>
+                  </div>
+                </td>
+              </tr>
+            </table>
+
+            <!-- Files -->
+            <h3 style="color:#1e293b;font-size:16px;margin:0 0 12px;">Attached Files</h3>
+            <table width="100%" cellpadding="0" cellspacing="0">
+              <tr>
+                <td style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:12px 16px;margin-bottom:8px;">
+                  <span style="color:#1e293b;font-weight:500;">📄 optimized_resume.pdf</span>
+                  <span style="color:#64748b;font-size:13px;float:right;">PDF Format</span>
+                </td>
+              </tr>
+              <tr><td style="height:8px;"></td></tr>
+              <tr>
+                <td style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:12px 16px;">
+                  <span style="color:#1e293b;font-weight:500;">📝 optimized_resume.docx</span>
+                  <span style="color:#64748b;font-size:13px;float:right;">Word Format</span>
+                </td>
+              </tr>
+              <tr><td style="height:8px;"></td></tr>
+              <tr>
+                <td style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:12px 16px;">
+                  <span style="color:#1e293b;font-weight:500;">🎯 interview_prep_guide.pdf</span>
+                  <span style="color:#64748b;font-size:13px;float:right;">Interview Prep</span>
+                </td>
+              </tr>
+            </table>
+
+            <p style="color:#475569;line-height:1.6;margin:32px 0 0;font-size:14px;">
+              Good luck with your applications! If you have any questions, reply to this email
+              and we'll be happy to help.
+            </p>
+          </td>
+        </tr>
+
+        <!-- Footer -->
+        <tr>
+          <td style="background:#f8fafc;border-top:1px solid #e2e8f0;padding:24px;text-align:center;">
+            <p style="color:#94a3b8;font-size:12px;margin:0;">
+              © 2026 Upwell · <a href="#" style="color:#2563eb;">Unsubscribe</a> ·
+              <a href="#" style="color:#2563eb;">Privacy Policy</a>
+            </p>
+          </td>
+        </tr>
+
+      </table>
+    </td></tr>
+  </table>
+</body>
+</html>
